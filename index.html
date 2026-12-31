@@ -32,8 +32,10 @@
   }
   </script>
   <script>document.documentElement.classList.add('js');</script>
+<link rel="stylesheet" href="a11y.css">
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to main content</a>
   <div class="glow" aria-hidden="true"><span class="g1"></span><span class="g2"></span></div>
 
   <header class="nav">
@@ -53,7 +55,7 @@
     </div>
   </header>
 
-  <main>
+  <main id="main" tabindex="-1">
     <section class="hero">
       <div class="container">
         <div>
@@ -182,7 +184,7 @@
           <h2>Dark by design.</h2>
           <p>A black canvas, one colour per layer, and full support for Dynamic Type, VoiceOver and Reduce Motion.</p>
         </div>
-        <div class="gallery">
+        <div class="gallery" tabindex="0" role="region" aria-label="App screenshots, scroll sideways for more">
           <figure><div class="shot"><img src="assets/shots/photos.webp" alt="Photos tab with a photo card and its metadata layers" loading="lazy" width="804" height="1747" /></div><figcaption>Every photo, with its layers</figcaption></figure>
           <figure><div class="shot"><img src="assets/shots/inspect.webp" alt="Inspector with the photo lifted into five layers" loading="lazy" width="804" height="1747" /></div><figcaption>Peel off any layer</figcaption></figure>
           <figure><div class="shot"><img src="assets/shots/clean.webp" alt="A clean photo with a green check" loading="lazy" width="804" height="1747" /></div><figcaption>Clean, then save or share</figcaption></figure>
